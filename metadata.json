@@ -1,0 +1,8 @@
+
+{
+  "name": "The Pit Stop Café",
+  "description": "A high-octane, car-lover themed café website with a fully integrated ordering system and POS management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
